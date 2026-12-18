@@ -3,7 +3,7 @@
   "_themeOptions": "minimal | creative | executive",
   "accentColor": "",
   "_accentColorHelp": "Optional. Example: #0F766E. Leave empty to use the theme colour.",
-  "footer": "Built as part of my AI learning journey. AI assistance is documented on each project page.",
+  "footer": "Built in Barcelona while learning AI in Business. AI help is documented on each project page.",
   "feedback": {
     "enabled": true,
     "_help": "Lets professors and reviewers send you feedback. Set \"enabled\": false to hide it. \"email\" defaults to the email in profile.json. \"formUrl\" is optional (e.g. a Google or Microsoft Form link starting with https://).",
