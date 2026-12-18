@@ -1,0 +1,22 @@
+{
+  "name": "Mohamed Abdelnaby",
+  "headline": "AI in Business student at EU Business School Barcelona",
+  "location": "Barcelona, Spain",
+  "bio": "I study AI in Business at EU Business School in Barcelona. I like turning messy data into clear business decisions, and I use AI as a tool I check rather than trust blindly. This portfolio documents my projects, including what the AI got wrong and how I fixed it.",
+  "photo": "/images/me.jpg",
+  "photoAlt": "Portrait of Mohamed Abdelnaby smiling, wearing a navy jumper",
+  "skills": [
+    "Data cleaning and analysis in Python (pandas)",
+    "Data visualisation",
+    "Survey and market research",
+    "Prompt design and AI-assisted work"
+  ],
+  "careerInterests": [
+    "Data and business analytics",
+    "Digital business strategy",
+    "AI consulting"
+  ],
+  "linkedin": "",
+  "email": "m.dudu1234@gmail.com",
+  "cv": ""
+}

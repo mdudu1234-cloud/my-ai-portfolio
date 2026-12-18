@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+/* Three themes share all components. Choose one in src/content/site.json. */
+:root, [data-theme='minimal'] {
+  --bg: #ffffff; --text: #18181b; --muted: #52525b; --soft: #f4f4f5; --line: #e4e4e7; --accent: #1d4ed8;
+  --display: system-ui, -apple-system, 'Segoe UI', sans-serif; --radius: 6px;
+}
+[data-theme='creative'] {
+  --bg: #fbf6ef; --text: #1f2a2e; --muted: #4f5b5f; --soft: #f1e6d8; --line: #e6d8c6; --accent: #b4532a;
+  --display: Georgia, 'Times New Roman', serif; --radius: 18px;
+}
+[data-theme='executive'] {
+  --bg: #f7f7f5; --text: #0f1b2d; --muted: #475467; --soft: #e9ecf1; --line: #d0d5dd; --accent: #0f3d63;
+  --display: 'Palatino Linotype', Palatino, Georgia, serif; --radius: 2px;
+}
+
+@theme inline {
+  --color-bg: var(--bg); --color-ink: var(--text); --color-muted: var(--muted); --color-soft: var(--soft);
+  --color-line: var(--line); --color-accent: var(--accent);
+}
+
+body { background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; line-height: 1.6; }
+a { text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
+.display { font-family: var(--display); }
+.btn { display: inline-block; background: var(--accent); color: #fff; padding: .65rem 1.1rem; border-radius: var(--radius); font-weight: 500; }
+.btn-outline { display: inline-block; border: 1px solid var(--text); padding: .6rem 1.05rem; border-radius: var(--radius); }
+.chip { border: 1px solid var(--line); padding: .2rem .7rem; border-radius: 999px; font-size: .9rem; background: var(--bg); }
+.chip-on { background: var(--text); color: var(--bg); }
+.card { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--bg); }
+.photo { border-radius: var(--radius); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

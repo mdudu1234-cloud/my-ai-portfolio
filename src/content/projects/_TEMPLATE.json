@@ -1,0 +1,47 @@
+{
+  "_help": "Copy this file, rename it (e.g. my-second-project.json) and fill in the fields. Files starting with _ are ignored.",
+  "title": "Project title",
+  "status": "draft",
+  "date": "2026-01-15",
+  "category": "Generative AI",
+  "summary": "One or two sentences describing the project.",
+  "image": "/images/example-project.svg",
+  "imageAlt": "Describe the image",
+  "problem": "What problem did you want to solve?",
+  "whyAI": "Why did you choose generative AI (or another AI technique)?",
+  "solution": "What did you build?",
+  "tools": [
+    "Claude",
+    "GitHub",
+    "Vercel"
+  ],
+  "prompts": [
+    "Paste one of the most important prompts you used"
+  ],
+  "aiOutput": "What did the AI generate?",
+  "aiGotWrong": "What did the AI get wrong?",
+  "whatIChanged": "What did you change, and why?",
+  "testing": "How did you test it?",
+  "learned": "What did you learn?",
+  "improve": "What would you improve next?",
+  "links": [
+    {
+      "label": "Live demo",
+      "url": "https://"
+    }
+  ],
+  "resources": [
+    {
+      "label": "Project notes",
+      "file": "/resources/example-project-notes.md"
+    }
+  ],
+  "_feedbackHelp": "Feedback you received about this project. Only publish it with the reviewer's permission. Leave the list empty [] to hide the section.",
+  "feedback": [
+    {
+      "from": "Name and role of the reviewer (with their permission)",
+      "date": "2026-02-01",
+      "text": "Paste the feedback you received here. Delete this block if you have none yet."
+    }
+  ]
+}

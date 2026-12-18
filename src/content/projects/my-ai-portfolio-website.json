@@ -1,0 +1,31 @@
+{
+  "title": "My AI portfolio website",
+  "status": "published",
+  "date": "2026-12-18",
+  "category": "Generative AI",
+  "summary": "A personal portfolio website I set up from a React template, using an AI assistant to fix setup errors and fill in my content.",
+  "image": "/images/example-project.svg",
+  "imageAlt": "Placeholder illustration for the portfolio project",
+  "problem": "I needed a public website to show my AI projects to professors and recruiters, but I had never set up a web project or used a terminal before.",
+  "whyAI": "An AI assistant can explain error messages in plain language and walk me through each step, so I could build a working site without a programming background.",
+  "solution": "A portfolio site built with Vite, React and Tailwind from a class template, edited in VS Code. My content lives in simple JSON files, and the site is published online with GitHub and Vercel.",
+  "tools": [
+    "Claude",
+    "VS Code",
+    "Node.js / npm",
+    "GitHub",
+    "Vercel"
+  ],
+  "prompts": [
+    "npm doesn't want to install. Here is the error: npm error enoent Could not read package.json ... what do I do?"
+  ],
+  "aiOutput": "The AI explained that npm was running in my Desktop folder instead of the project folder, gave me the command to move into my-ai-portfolio and install, and helped fill in my profile and this project page.",
+  "aiGotWrong": "Its first answer was generic: it listed three possible situations because it did not know my project yet. It also could not run the install for me, because its tools run on a different operating system from my Mac.",
+  "whatIChanged": "I ran the install myself from the correct folder in the VS Code terminal. I checked the texts the AI drafted and rewrote them in my own words.",
+  "testing": "I ran npm run dev and checked the site at localhost:5173, then tested the page at phone width and ran npm run build before publishing.",
+  "learned": "Most setup errors come from being in the wrong folder. The terminal path tells you where a command will run, and an AI is most useful once you give it the exact error message.",
+  "improve": "Add my own photo, more projects during the semester and a more personal design.",
+  "links": [],
+  "resources": [],
+  "feedback": []
+}

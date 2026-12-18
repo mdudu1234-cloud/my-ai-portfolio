@@ -1,0 +1,29 @@
+{
+  "title": "SkyBridge Air: route revenue and delay analysis",
+  "status": "published",
+  "date": "2026-11-06",
+  "category": "Data analysis",
+  "summary": "A group data project for BARBM212: I cleaned a messy airline flights dataset in Python and found which routes earn the most and what goes with delays.",
+  "image": "/images/skybridge-air.png",
+  "imageAlt": "Title graphic for the SkyBridge Air analysis with a simple bar chart",
+  "problem": "SkyBridge Air, a fictional regional airline, wanted to know which routes earn the most and what is linked to departure delays. The raw flight data was messy: the same route written several ways, text inside number columns, duplicate flights and impossible values like 999 passengers.",
+  "whyAI": "I had little Python experience. An AI assistant helped me write the Colab code step by step and explained each part, so I could focus on the business question and on checking the data decisions.",
+  "solution": "A Google Colab notebook that profiles the raw data, cleans a copy while recording every decision in a change log, compares raw and clean data with a validation scorecard, and then produces statistics, group comparisons, a correlation check, five charts and three business findings.",
+  "tools": [
+    "Google Colab",
+    "Python (pandas, matplotlib)",
+    "Claude"
+  ],
+  "prompts": [
+    "Write Colab code for the airline flights analysis (A1_05_airline_flights.csv, scenario SkyBridge Air), with explanations, and guidance on what to write in the report."
+  ],
+  "aiOutput": "Python code for loading the data from Google Drive, cleaning it with a logged decision for each fix, descriptive statistics, group comparisons by route, aircraft and time of day, and five charts with titles that state the finding.",
+  "aiGotWrong": "In the step that saves the clean file, the AI put a temporary folder path from its own computer instead of our Google Drive folder, so the clean dataset would not be saved where the rest of the group could find it. Some cleaning choices also needed checking, for example the risk that a decimal comma like 1,5 is read as 15.",
+  "whatIChanged": "The save step must use our Drive folder (folder + file name), not the AI's temporary path. I reviewed each cleaning rule in the change log, including its risk, before accepting it, and checked that the chart titles matched the numbers.",
+  "testing": "A validation scorecard compares the raw and clean tables (missing values, duplicates, impossible values), and a before-and-after view shows the same flights in both versions.",
+  "learned": "Cleaning decisions change the results: different cleaned versions of the same data gave different route totals. Every fix needs a written reason, and revenue is not profit, because the data has no cost columns.",
+  "improve": "Add cost data to look at profit rather than revenue, and test the delay findings across seasons and weather.",
+  "links": [],
+  "resources": [],
+  "feedback": []
+}
